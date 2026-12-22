@@ -20,9 +20,18 @@ header {
 }
 
 .logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
   font-weight: bold;
   font-size: 1.2rem;
 }
+
+.logo img {
+  height: 45px;
+  width: auto;
+}
+
 
 nav a {
   color: #cbd5e1;
